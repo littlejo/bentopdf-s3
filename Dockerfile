@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 ARG GO_VERSION=1.27
-ARG RCLONE_VERSION=1.76.0
+ARG RCLONE_VERSION=1.76.1
 
 FROM docker.io/library/golang:${GO_VERSION}-trixie AS build
 WORKDIR /src
